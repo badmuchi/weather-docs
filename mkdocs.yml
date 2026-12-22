@@ -1,11 +1,10 @@
 site_name: Документация WeatherSniffer
 theme:
   name: material
-
 nav:
   - Главная: index.md
   - Документация CLI и API: api.md
-
+  - Тёмная тема: dark-mode.md
 plugins:
   - search
   - swagger-ui-tag
