@@ -1,26 +1,20 @@
-paths:
-  /user/settings:
-    post:
-      summary: Управление темным режимом.
-      description: Включает автоматический темный режим интерфейса. Утилита сама активирует его после 18:00 на основе системного времени.
-      requestBody:
-          required: true
-          content:
-            application/json:
-              schema:
-                type: object
-              example:
-                dark_mode: true
-      responses:
-        '204':
-          description: Настройки успешно применились.
-        '401':
-          description: Пользователь не авторизован (отсутствует токен).
-    ```json
-    {
-      "status": "success",
-      "condition": {
-        > 204 Dark mode activated.
-        > 401 User not authorized.
-      }
-    }
+# Тёмная тема
+
+WeatherSniffer поддерживает автоматическое переключение интерфейса в тёмный режим после 18:00 по системному времени, а также ручное управление через API.
+
+## Эндпоинт управления
+
+`POST /user/settings`
+
+Включает или отключает автоматический тёмный режим интерфейса.
+
+### Пример запроса
+
+```json
+{
+  "dark_mode": true
+}
+```
+### Ответы
+204 No Content — настройки успешно применены (Dark mode activated.).
+401 Unauthorized — пользователь не авторизован (отсутствует токен: User not authorized.).
