@@ -8,3 +8,5 @@ nav:
 plugins:
   - search
   - swagger-ui-tag
+markdown_extensions:
+  - admonition
