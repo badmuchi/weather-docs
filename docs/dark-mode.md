@@ -17,4 +17,5 @@ WeatherSniffer поддерживает автоматическое перек�
 ```
 ### Ответы
 204 No Content — настройки успешно применены (Dark mode activated.).
+
 401 Unauthorized — пользователь не авторизован (отсутствует токен: User not authorized.).
